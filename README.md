@@ -51,6 +51,18 @@
 
 <br/>
 
+## Más proyectos &nbsp;|&nbsp; More projects
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [ConcursITO](https://github.com/ItzelOrtix/Proyecto_final-Hackaton) | Plataforma para organizar hackatones: equipos, jueces, evaluaciones y constancias en PDF | Laravel 12, Tailwind, Docker |
+| [Agenda para estéticas](https://github.com/ItzelOrtix/EsteticaAgendaBack) | Citas por WhatsApp con bot, recordatorios automáticos y agenda en tiempo real | Node.js, PostgreSQL, Socket.IO, Twilio, Next.js |
+| [Medicit](https://github.com/ItzelOrtix/Medicit) | Agenda médica con roles de paciente, médico y administrador | Spring Boot, PostgreSQL, React, Docker |
+| [Líneas Unidas](https://github.com/ItzelOrtix/LineasUnidas) | Gestión de viajes y reservas de boletos para una línea de transporte | Spring Boot, MySQL, Thymeleaf |
+| [Portafolio](https://itzelortix.github.io/Portfolio/) | Mi sitio personal con experiencia y proyectos | HTML, CSS, JavaScript |
+
+<br/>
+
 ## <img src="./icon-stats.svg" width="20" style="vertical-align:middle"/> Estadísticas &nbsp;|&nbsp; Statistics
 
 <div align="center">
